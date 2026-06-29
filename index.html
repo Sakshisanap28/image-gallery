@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Lumière — A Quiet Image Journal</title>
+  <meta name="description" content="A hand-curated photo journal of architecture, nature, portraits and quiet abstractions. Filter, hover, and enter the lightbox with your arrow keys." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- Top bar -->
+    <div class="top-bar">
+      <div class="top-bar-inner">
+        <span class="top-bar-item">
+          <svg class="icon-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+            <circle cx="12" cy="13" r="3" />
+          </svg>
+          Maison Lumière
+        </span>
+        <span class="top-bar-item hide-sm">Volume Seven · Summer 2026</span>
+        <span class="top-bar-item">EN / FR</span>
+      </div>
+    </div>
+
+    <!-- Editorial hero -->
+    <header class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="serial">No. 014 — A photo journal</span>
+          <h1 class="hero-title">
+            The hours <em class="text-primary">between</em><br />
+            the everyday <em>&amp; the rare.</em>
+          </h1>
+          <p class="hero-body">
+            A small, slow journal of photographs gathered from friends and
+            wanderers — buildings caught in afternoon light, quiet faces,
+            landscapes that wait for no one. Pinned by hand. Updated when
+            something moves us.
+          </p>
+          <div class="hero-meta">
+            <span>14 frames</span>
+            <span class="rule"></span>
+            <span>4 chapters</span>
+            <span class="rule"></span>
+            <span>1 curator</span>
+          </div>
+        </div>
+
+        <figure class="hero-plate">
+          <div class="plate-frame">
+            <img
+              src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80"
+              alt="A quiet morning room with light cutting across the floor"
+            />
+          </div>
+          <figcaption class="plate-caption">
+            <span>Plate 001 · Morning Room</span>
+            <span>Mumbai, 2026</span>
+          </figcaption>
+          <div class="hand-note" aria-hidden="true">“the light here is honest.”</div>
+        </figure>
+      </div>
+    </header>
+
+    <!-- Filters -->
+    <nav class="filter-bar">
+      <div class="filter-inner">
+        <span class="filter-label">Chapters</span>
+        <div class="filter-tabs" id="filter-tabs">
+          <button class="filter-tab is-active" data-category="all">All</button>
+          <button class="filter-tab" data-category="architecture">Architecture</button>
+          <button class="filter-tab" data-category="nature">Nature</button>
+          <button class="filter-tab" data-category="portrait">Portraits</button>
+          <button class="filter-tab" data-category="abstract">Abstract</button>
+        </div>
+        <span class="filter-count" id="frame-count">14 frames</span>
+      </div>
+    </nav>
+
+    <!-- Masonry gallery -->
+    <main class="gallery" id="gallery">
+      <!-- Photos are injected by script.js -->
+    </main>
+
+    <p class="empty-state" id="empty-state" hidden>
+      Nothing pinned to this chapter — yet.
+    </p>
+
+    <!-- Footer -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Maison Lumière</div>
+      <p class="footer-text">
+        A small studio journal. Printed in spirit, published on the web.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Visit</div>
+      <p class="footer-text">
+        Bandra West<br />
+        Mumbai, Maharashtra 400050
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-heading">Correspond</div>
+      <p class="footer-text">
+        hello@maison-lumiere.in<br />
+        Letters welcome.
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <span>© 2026 Maison Lumière</span>
+      <span>Photography courtesy of their authors, via Unsplash</span>
+    </div>
+  </div>
+</footer>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </svg>
+    </button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m15 18-6-6 6-6" />
+      </svg>
+    </button>
+    <button class="lightbox-next" id="lightbox-next" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m9 18 6-6-6-6" />
+      </svg>
+    </button>
+
+    <figure class="lightbox-figure" id="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <div class="lightbox-title" id="lightbox-title"></div>
+        <div class="lightbox-details" id="lightbox-details"></div>
+        <div class="lightbox-counter" id="lightbox-counter"></div>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
